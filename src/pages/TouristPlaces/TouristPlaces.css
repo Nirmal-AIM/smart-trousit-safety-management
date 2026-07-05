@@ -1,0 +1,442 @@
+/* =============================================
+   TOURIST PLACES PAGE — Flat CSS (no nesting)
+   ============================================= */
+
+.tourist-places-page {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* === HERO === */
+.tourist-places-page .tp-hero {
+  background: linear-gradient(
+      rgba(30, 64, 175, 0.82),
+      rgba(59, 130, 246, 0.78)
+    ),
+    url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1950&q=80')
+    center / cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px 80px;
+}
+
+.tourist-places-page .tp-hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.tourist-places-page .tp-hero p {
+  font-size: 1.2rem;
+  max-width: 680px;
+  margin: 0 auto;
+  opacity: 0.92;
+}
+
+/* === MAP SECTION === */
+.tourist-places-page .tp-map-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.tourist-places-page .tp-section-title {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.tourist-places-page .tp-section-title h2 {
+  font-size: 1.9rem;
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.tourist-places-page .tp-section-title p {
+  color: #64748b;
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Search Form */
+.tourist-places-page .tp-search-form {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.tourist-places-page .tp-search-form input {
+  flex: 1;
+  max-width: 600px;
+  padding: 14px 22px;
+  border: 2px solid #e2e8f0;
+  border-radius: 50px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.25s;
+  font-family: inherit;
+}
+
+.tourist-places-page .tp-search-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.tourist-places-page .tp-search-form button {
+  padding: 14px 24px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.25s;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.tourist-places-page .tp-search-form button:hover {
+  background: #2563eb;
+}
+
+.tourist-places-page .tp-search-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.tourist-places-page .tp-search-msg {
+  text-align: center;
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+/* Map Canvas */
+.tourist-places-page .tp-map-canvas {
+  height: 430px;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  position: relative;
+  background: #e2e8f0;
+}
+
+.tourist-places-page .tp-map-placeholder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  gap: 14px;
+}
+
+/* === FEATURE PILLS === */
+.tourist-places-page .tp-features {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 36px auto;
+  padding: 0 24px;
+}
+
+.tourist-places-page .tp-feature-pill {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 50px;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #1e40af;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tourist-places-page .tp-feature-pill:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.tourist-places-page .tp-feature-pill i {
+  color: #3b82f6;
+  font-size: 1rem;
+}
+
+/* === DIVIDER === */
+.tourist-places-page .tp-divider {
+  height: 1px;
+  background: #e2e8f0;
+  max-width: 1100px;
+  margin: 0 auto 40px;
+}
+
+/* === DESTINATIONS GRID === */
+.tourist-places-page .tp-destinations {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 0 24px;
+}
+
+.tourist-places-page .tp-destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.tourist-places-page .tp-destination-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.tourist-places-page .tp-destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+}
+
+.tourist-places-page .tp-card-header {
+  padding: 18px 20px 14px;
+  background: linear-gradient(135deg, #eff6ff, #e0f2fe);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tourist-places-page .tp-card-header h3 {
+  color: #1e40af;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.tourist-places-page .tp-risk-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tourist-places-page .tp-risk-badge.low-risk {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.tourist-places-page .tp-risk-badge.medium-risk {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.tourist-places-page .tp-card-body {
+  padding: 18px 20px 20px;
+}
+
+.tourist-places-page .tp-card-desc {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.tourist-places-page .tp-risk-tag {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.tourist-places-page .tp-risk-tag.low-risk {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.tourist-places-page .tp-risk-tag.medium-risk {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.tourist-places-page .tp-card-stats {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.tourist-places-page .tp-stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.tourist-places-page .tp-details-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s;
+  font-family: inherit;
+}
+
+.tourist-places-page .tp-details-btn:hover {
+  background: #2563eb;
+}
+
+/* === GEOFENCING SECTION === */
+.tourist-places-page .tp-geofencing {
+  background: white;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 48px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+.tourist-places-page .tp-geofencing h2 {
+  text-align: center;
+  color: #1e40af;
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.tourist-places-page .tp-info-cards {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.tourist-places-page .tp-info-card {
+  flex: 1;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.tourist-places-page .tp-info-card h3 {
+  color: #1e40af;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.tourist-places-page .tp-info-card p {
+  color: #64748b;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.tourist-places-page .tp-info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tourist-places-page .tp-info-card li {
+  padding: 6px 0;
+  color: #475569;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.tourist-places-page .tp-info-card li::before {
+  content: "✔";
+  color: #3b82f6;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* How it works */
+.tourist-places-page .tp-how-it-works {
+  background: #f1f5f9;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+}
+
+.tourist-places-page .tp-how-it-works h3 {
+  color: #1e40af;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.tourist-places-page .tp-steps {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.tourist-places-page .tp-step {
+  flex: 1;
+  max-width: 220px;
+}
+
+.tourist-places-page .tp-step-icon {
+  width: 58px;
+  height: 58px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  font-size: 1.4rem;
+}
+
+.tourist-places-page .tp-step h4 {
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.tourist-places-page .tp-step p {
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .tourist-places-page .tp-hero h1 { font-size: 2rem; }
+  .tourist-places-page .tp-info-cards { flex-direction: column; }
+  .tourist-places-page .tp-steps { flex-direction: column; align-items: center; }
+  .tourist-places-page .tp-geofencing { padding: 32px 20px; }
+  .tourist-places-page .tp-destination-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .tourist-places-page .tp-search-form { flex-direction: column; }
+  .tourist-places-page .tp-search-form input { max-width: 100%; }
+  .tourist-places-page .tp-map-canvas { height: 300px; }
+}

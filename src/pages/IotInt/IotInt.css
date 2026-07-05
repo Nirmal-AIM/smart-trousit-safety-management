@@ -1,0 +1,230 @@
+.iot-int-page {
+  /* Hero Section */
+  .hero {
+      background: linear-gradient(rgba(0, 74, 173, 0.9), rgba(106, 183, 255, 0.9)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+  }
+
+  .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 16px;
+  }
+
+  .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+  }
+
+  .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+  }
+
+  .section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      padding: 40px;
+      margin-bottom: 40px;
+      text-align: left;
+  }
+
+  .section h2 {
+      color: #004aad;
+      margin-bottom: 30px;
+      font-size: 24px;
+      border-bottom: 2px solid #f0f7ff;
+      padding-bottom: 10px;
+  }
+
+  /* Smart Band Section */
+  .smart-band {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+  }
+
+  .band-image {
+      flex: 1;
+      max-width: 450px;
+  }
+
+  .band-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  }
+
+  .band-features {
+      flex: 1.2;
+  }
+
+  .band-features h2 {
+      font-size: 28px;
+      color: #004aad;
+      margin-bottom: 15px;
+  }
+
+  .band-features p {
+      color: #475569;
+      margin-bottom: 25px;
+      font-size: 16px;
+      line-height: 1.6;
+  }
+
+  .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+  }
+
+  .features-grid .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: #f0f7ff;
+      padding: 15px;
+      border-radius: 8px;
+  }
+
+  .features-grid .feature-item i {
+      font-size: 24px;
+      color: #004aad;
+  }
+
+  .features-grid .feature-item h4 {
+      font-size: 16px;
+      color: #1e293b;
+      margin: 0;
+  }
+
+  /* Advanced Features Grid */
+  .features-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+  }
+
+  .feature-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 25px;
+      transition: all 0.3s;
+  }
+
+  .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      border-color: #004aad;
+  }
+
+  .feature-card h3 {
+      font-size: 18px;
+      color: #004aad;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+  }
+
+  .feature-card h3 i {
+      font-size: 20px;
+  }
+
+  .feature-card p {
+      color: #475569;
+      font-size: 14px;
+      line-height: 1.6;
+  }
+
+  /* Benefits Section */
+  .benefits {
+      display: flex;
+      gap: 30px;
+  }
+
+  .benefit-card {
+      flex: 1;
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 25px;
+      border-left: 4px solid #004aad;
+  }
+
+  .benefit-card h3 {
+      color: #004aad;
+      margin-bottom: 20px;
+      font-size: 18px;
+  }
+
+  .checklist {
+      list-style: none;
+      padding: 0;
+  }
+
+  .checklist li {
+      padding: 8px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #475569;
+      font-size: 15px;
+  }
+
+  .checklist li::before {
+      content: "✔";
+      color: #10b981;
+      font-weight: bold;
+  }
+
+  /* Specifications Table */
+  .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+  }
+
+  .specs-table th, .specs-table td {
+      border: 1px solid #e2e8f0;
+      padding: 15px;
+      text-align: left;
+      vertical-align: top;
+  }
+
+  .specs-table th {
+      background: #f0f7ff;
+      color: #004aad;
+      font-weight: 600;
+  }
+
+  .specs-table ul {
+      padding-left: 20px;
+      margin: 0;
+  }
+
+  .specs-table ul li {
+      color: #475569;
+      margin-bottom: 5px;
+  }
+
+  @media (max-width: 900px) {
+      .smart-band {
+          flex-direction: column;
+      }
+      
+      .band-image {
+          max-width: 100%;
+      }
+      
+      .benefits {
+          flex-direction: column;
+      }
+  }
+}

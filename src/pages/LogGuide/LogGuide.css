@@ -1,0 +1,448 @@
+.log-guide-page {
+  /* Main Content */
+  .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      min-height: calc(100vh - 80px);
+  }
+
+  .auth-card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+      margin-bottom: 40px;
+  }
+
+  .auth-header {
+      margin-bottom: 30px;
+  }
+
+  .auth-icon {
+      width: 80px;
+      height: 80px;
+      background: #eff6ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+  }
+
+  .auth-icon i {
+      font-size: 36px;
+      color: #3b82f6;
+  }
+
+  .auth-title {
+      font-size: 28px;
+      color: #1e40af;
+      margin-bottom: 10px;
+  }
+
+  .auth-subtitle {
+      font-size: 16px;
+      color: #64748b;
+      line-height: 1.5;
+  }
+
+  .blockchain-id-input {
+      margin-bottom: 25px;
+  }
+
+  .input-label {
+      display: block;
+      text-align: left;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #374151;
+  }
+
+  .input-field {
+      width: 100%;
+      padding: 15px 20px;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 16px;
+      transition: all 0.3s;
+  }
+
+  .input-field:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  }
+
+  .verify-btn {
+      width: 100%;
+      padding: 15px;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  .verify-btn:hover {
+      background: #2563eb;
+  }
+
+  .blockchain-info {
+      background: #f1f5f9;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 30px;
+      text-align: left;
+  }
+
+  .info-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+  }
+
+  .info-text {
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.5;
+  }
+
+  /* Guide Portal Styles (initially hidden) */
+  .guide-portal {
+      width: 100%;
+      margin-top: 20px;
+  }
+
+  .portal-header {
+      text-align: center;
+      margin-bottom: 40px;
+  }
+
+  .portal-header h1 {
+      font-size: 32px;
+      color: #1e40af;
+      margin-bottom: 10px;
+  }
+
+  .portal-header p {
+      font-size: 18px;
+      color: #64748b;
+  }
+
+  .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 40px;
+  }
+
+  .stat-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      text-align: center;
+  }
+
+  .stat-value {
+      font-size: 32px;
+      font-weight: 700;
+      color: #1e40af;
+      margin-bottom: 5px;
+  }
+
+  .stat-label {
+      font-size: 16px;
+      color: #64748b;
+  }
+
+  .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+  }
+
+  .guide-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: all 0.3s;
+  }
+
+  .guide-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .guide-header {
+      padding: 25px 25px 15px;
+      border-bottom: 1px solid #e2e8f0;
+  }
+
+  .guide-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .verified-badge {
+      background: #10b981;
+      color: white;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+  }
+
+  .guide-location {
+      color: #64748b;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+  }
+
+  .guide-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .guide-rating {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+  }
+
+  .rating-value {
+      font-weight: 600;
+      color: #1e293b;
+  }
+
+  .rating-count {
+      color: #64748b;
+      font-size: 14px;
+  }
+
+  .safety-score {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+  }
+
+  .guide-content {
+      padding: 20px 25px;
+  }
+
+  .guide-description {
+      color: #475569;
+      line-height: 1.6;
+      margin-bottom: 20px;
+  }
+
+  .guide-section {
+      margin-bottom: 20px;
+  }
+
+  .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+  }
+
+  .section-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+  }
+
+  .specialization-tag, .language-tag {
+      background: #f1f5f9;
+      color: #475569;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 14px;
+  }
+
+  .certification-tag {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+  }
+
+  .guide-footer {
+      padding: 15px 25px;
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .guide-price {
+      font-weight: 600;
+      color: #1e40af;
+  }
+
+  .guide-availability {
+      font-size: 14px;
+      color: #64748b;
+  }
+
+  .guide-actions {
+      display: flex;
+      gap: 10px;
+  }
+
+  .action-btn {
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s;
+      border: none;
+  }
+
+  .chat-btn {
+      background: #f1f5f9;
+      color: #64748b;
+      border: 1px solid #e2e8f0;
+  }
+
+  .chat-btn:hover {
+      background: #e2e8f0;
+  }
+
+  .book-btn {
+      background: #3b82f6;
+      color: white;
+  }
+
+  .book-btn:hover {
+      background: #2563eb;
+  }
+
+  /* Features Section */
+  .features-section {
+      width: 100%;
+      margin-top: 50px;
+  }
+
+  .features-section .section-title {
+      font-size: 24px;
+      color: #1e40af;
+      text-align: center;
+      margin-bottom: 30px;
+  }
+
+  .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+  }
+
+  .feature-card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s;
+  }
+
+  .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .feature-icon {
+      width: 60px;
+      height: 60px;
+      background: #eff6ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+  }
+
+  .feature-icon i {
+      font-size: 24px;
+      color: #3b82f6;
+  }
+
+  .feature-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 10px;
+  }
+
+  .feature-desc {
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.5;
+      text-align: center;
+  }
+
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+      .guides-grid {
+          grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .stats-grid {
+          grid-template-columns: repeat(2, 1fr);
+      }
+  }
+
+  @media (max-width: 768px) {
+      .guides-grid {
+          grid-template-columns: 1fr;
+      }
+      .stats-grid {
+          grid-template-columns: 1fr;
+      }
+      .auth-card {
+          padding: 30px 20px;
+      }
+  }
+}
